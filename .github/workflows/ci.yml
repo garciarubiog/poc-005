@@ -6,8 +6,8 @@ on:
 jobs:
  build-test-analyze:
    runs-on: ubuntu-latest
- steps:
+   steps:
    # 1. Checkout del código
    - name: Checkout repository
-   uses: actions/checkout@v4
+     uses: actions/checkout@v4
    
